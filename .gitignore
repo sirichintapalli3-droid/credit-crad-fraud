@@ -1,0 +1,4 @@
+*.mp4 
+*.joblib 
+venv/ 
+__pycache__/ 

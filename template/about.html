@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="container bg-white text-dark p-5 rounded shadow-lg mt-4 mb-5">
+  <h3 class="text-center mb-4 text-primary fw-bold">About the Project</h3>
+
+  <p class="lead text-center text-muted mb-4">
+    Credit Card Fraud Detection — a web app that identifies likely fraudulent
+    credit card transactions using ensemble machine learning models.
+  </p>
+
+  <p>
+    This project demonstrates end-to-end fraud detection: preprocessing an
+    anonymized transactions dataset, training ensemble classifiers (Random
+    Forest, Decision Tree, Stacked/Ensemble models), and exposing a simple
+    prediction interface to evaluate individual transactions in real time.
+  </p>
+
+  <p>
+    The models are trained to prioritize precision and recall for rare fraud
+    events. The app includes dataset upload, preprocessing steps, model
+    evaluation, and a prediction endpoint for users to test transactions.
+  </p>
+
+  <p>
+    Contributors: Project team. For implementation details and to reproduce
+    results, see the repository and stored model files in the `model/` and
+    `models/` directories.
+  </p>
+
+  <div class="text-center mt-4">
+    <a href="/" class="btn btn-outline-primary btn-lg">Return Home</a>
+  </div>
+</div>
+{% endblock %}
